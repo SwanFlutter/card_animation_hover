@@ -4,8 +4,9 @@ import 'package:example/main.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  testWidgets('renders the demo cards with every hover style',
-      (WidgetTester tester) async {
+  testWidgets('renders the demo cards with every hover style', (
+    WidgetTester tester,
+  ) async {
     await tester.pumpWidget(const MyApp());
     await tester.pump();
 

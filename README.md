@@ -1,3 +1,7 @@
+# Card Animation Hover
+
+This class is a StatefulWidget that displays a card with a hover animation effect.
+
 [![pub version](https://img.shields.io/pub/v/card_animation_hover.svg?logo=flutter&color=02569B)](https://pub.dev/packages/card_animation_hover)
 [![pub points](https://img.shields.io/pub/points/card_animation_hover?color=2E8B57&label=pub%20points&logo=flutter)](https://pub.dev/packages/card_animation_hover/score)
 [![pub likes](https://img.shields.io/pub/likes/card_animation_hover?color=FFD700&logo=heart)](https://pub.dev/packages/card_animation_hover/score)
@@ -16,7 +20,7 @@
 [![last commit](https://img.shields.io/github/last-commit/SwanFlutter/card_animation_hover?color=FF4500&label=last%20commit)](https://github.com/SwanFlutter/card_animation_hover/commits/main)
 [![code style](https://img.shields.io/badge/code%20style-flutter_lints-40C4FF.svg?style=flat)](https://pub.dev/packages/flutter_lints)
 
-This class is a StatefulWidget that displays a card with a hover animation effect.
+
 
 ## Features
 

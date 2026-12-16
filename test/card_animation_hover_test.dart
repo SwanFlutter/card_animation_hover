@@ -21,9 +21,7 @@ void main() {
     final binding = TestWidgetsFlutterBinding.ensureInitialized();
     final bytes = base64Decode(_transparentPngBase64);
     final manifest = const StandardMessageCodec().encodeMessage(
-      <String, List<Object?>>{
-        'assets/missing.png': <Object?>[],
-      },
+      <String, List<Object?>>{'assets/missing.png': <Object?>[]},
     );
     binding.defaultBinaryMessenger.setMockMessageHandler('flutter/assets', (
       message,
@@ -40,13 +38,13 @@ void main() {
   });
 
   tearDownAll(() {
-    TestWidgetsFlutterBinding.ensureInitialized()
-        .defaultBinaryMessenger
+    TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger
         .setMockMessageHandler('flutter/assets', null);
   });
 
-  Widget wrap(Widget child) =>
-      MaterialApp(home: Scaffold(body: Center(child: child)));
+  Widget wrap(Widget child) => MaterialApp(
+    home: Scaffold(body: Center(child: child)),
+  );
 
   testWidgets('default constructor renders the card', (tester) async {
     await tester.pumpWidget(wrap(const CardAnimationHover(card: card)));
@@ -63,9 +61,7 @@ void main() {
   });
 
   testWidgets('glow named constructor renders the card', (tester) async {
-    await tester.pumpWidget(
-      wrap(const CardAnimationHover.glow(card: card)),
-    );
+    await tester.pumpWidget(wrap(const CardAnimationHover.glow(card: card)));
 
     expect(find.text('Hi'), findsOneWidget);
     expect(find.text('Text'), findsOneWidget);
@@ -87,13 +83,7 @@ void main() {
 
   testWidgets('default constructor honours width and height', (tester) async {
     await tester.pumpWidget(
-      wrap(
-        const CardAnimationHover(
-          card: card,
-          width: 200.0,
-          height: 300.0,
-        ),
-      ),
+      wrap(const CardAnimationHover(card: card, width: 200.0, height: 300.0)),
     );
 
     final size = tester.getSize(find.byType(CardAnimationHover));

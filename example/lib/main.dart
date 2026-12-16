@@ -31,9 +31,7 @@ class MyHomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Card Animation Hover'),
-      ),
+      appBar: AppBar(title: const Text('Card Animation Hover')),
       body: Center(
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(40.0),
@@ -44,18 +42,14 @@ class MyHomePage extends StatelessWidget {
             children: [
               _DemoCard(
                 label: 'DEFAULT',
-                builder: (card, onTap) => CardAnimationHover(
-                  card: card,
-                  onTap: onTap,
-                ),
+                builder: (card, onTap) =>
+                    CardAnimationHover(card: card, onTap: onTap),
                 card: cards[0],
               ),
               _DemoCard(
                 label: 'SCALE',
-                builder: (card, onTap) => CardAnimationHover.scale(
-                  card: card,
-                  onTap: onTap,
-                ),
+                builder: (card, onTap) =>
+                    CardAnimationHover.scale(card: card, onTap: onTap),
                 card: cards[1],
               ),
               _DemoCard(
@@ -78,10 +72,8 @@ class MyHomePage extends StatelessWidget {
               ),
               _DemoCard(
                 label: 'SHINE',
-                builder: (card, onTap) => CardAnimationHover.shine(
-                  card: card,
-                  onTap: onTap,
-                ),
+                builder: (card, onTap) =>
+                    CardAnimationHover.shine(card: card, onTap: onTap),
                 card: cards[4],
               ),
             ],
@@ -100,10 +92,8 @@ class _DemoCard extends StatelessWidget {
   });
 
   final String label;
-  final Widget Function(
-    Map<String, String> card,
-    void Function() onTap,
-  ) builder;
+  final Widget Function(Map<String, String> card, void Function() onTap)
+  builder;
   final Map<String, String> card;
 
   @override
@@ -114,11 +104,12 @@ class _DemoCard extends StatelessWidget {
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 14.0, vertical: 6.0),
           decoration: BoxDecoration(
-            color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.15),
+            color: Theme.of(context).colorScheme.primary
+                .withValues(alpha: 0.15),
             borderRadius: BorderRadius.circular(999.0),
             border: Border.all(
-              color:
-                  Theme.of(context).colorScheme.primary.withValues(alpha: 0.4),
+              color: Theme.of(context).colorScheme.primary
+                  .withValues(alpha: 0.4),
             ),
           ),
           child: Text(
@@ -132,16 +123,13 @@ class _DemoCard extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 16.0),
-        builder(
-          card,
-          () {
-            ScaffoldMessenger.of(context)
-              ..hideCurrentSnackBar()
-              ..showSnackBar(
-                SnackBar(content: Text('${card['header']} • $label')),
-              );
-          },
-        ),
+        builder(card, () {
+          ScaffoldMessenger.of(context)
+            ..hideCurrentSnackBar()
+            ..showSnackBar(
+              SnackBar(content: Text('${card['header']} • $label')),
+            );
+        }),
       ],
     );
   }

@@ -111,9 +111,9 @@ class CardAnimationHover extends StatefulWidget {
     this.width = 240.0,
     this.scaleFactor = 1.06,
     this.animationDuration = const Duration(milliseconds: 350),
-  })  : showAnimation = true,
-        glowColor = Colors.white,
-        _variant = _CardVariant.scale;
+  }) : showAnimation = true,
+       glowColor = Colors.white,
+       _variant = _CardVariant.scale;
 
   /// Creates a [CardAnimationHover] that emits a colored bloom around the
   /// card on hover.
@@ -134,8 +134,8 @@ class CardAnimationHover extends StatefulWidget {
     this.scaleFactor = 1.06,
     this.glowColor = Colors.white,
     this.animationDuration = const Duration(milliseconds: 350),
-  })  : showAnimation = true,
-        _variant = _CardVariant.glow;
+  }) : showAnimation = true,
+       _variant = _CardVariant.glow;
 
   /// Creates a [CardAnimationHover] tuned for modern product/shop cards.
   ///
@@ -159,8 +159,8 @@ class CardAnimationHover extends StatefulWidget {
     this.scaleFactor = 1.04,
     this.glowColor = Colors.white,
     this.animationDuration = const Duration(milliseconds: 320),
-  })  : showAnimation = true,
-        _variant = _CardVariant.shop;
+  }) : showAnimation = true,
+       _variant = _CardVariant.shop;
 
   /// Creates a [CardAnimationHover] with a glossy light sweep across the card
   /// on hover, for a polished storefront look.
@@ -184,8 +184,8 @@ class CardAnimationHover extends StatefulWidget {
     this.scaleFactor = 1.02,
     this.glowColor = Colors.white,
     this.animationDuration = const Duration(milliseconds: 700),
-  })  : showAnimation = true,
-        _variant = _CardVariant.shine;
+  }) : showAnimation = true,
+       _variant = _CardVariant.shine;
 
   @override
   // The variant decides which standalone hover implementation backs this
